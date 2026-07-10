@@ -46,8 +46,63 @@ span{
     -webkit-text-fill-color: transparent;
 
 }
+
+.com{
+    animation-name: move;
+    /* animation-delay: 1s; */
+    animation-duration: 2s;
+    animation-fill-mode: backwards;
+}
+.beaut{
+    animation-name: move1;
+    animation-delay: 2s;
+    animation-duration: 2s;
+    animation-fill-mode: backwards;
+
+}
 .pre{
     color: #9CA3AF;
+    animation-name: move2;
+    animation-delay: 4s;
+    animation-duration: 2s;
+    animation-fill-mode: backwards;
+
+}
+@keyframes move{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }to{
+                opacity: 1;
+        transform: translateY(0px);
+    }
+}
+@keyframes move1{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }to{
+                opacity: 1;
+        transform: translateY(0px);
+    }
+}
+@keyframes move2{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }to{
+                opacity: 1;
+        transform: translateY(0px);
+    }
+}
+@keyframes move3{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }to{
+                opacity: 1;
+        transform: translateY(0px);
+    }
 }
 .grid{
     display: grid;
@@ -55,9 +110,13 @@ span{
     grid-template-columns: repeat(3,1fr);
     /* background-color: black; */
     /* color: white; */
-    margin-top: 15px;
+    margin-top: 45px;
     /* gap:4px; */
     /* border:2px solid black; */
+     animation-name: move3;
+    animation-delay: 6s;
+    animation-duration: 2s;
+    animation-fill-mode: backwards;
 }
 .card{
     width: 400px;
@@ -65,6 +124,11 @@ span{
     display: flex;
     flex-direction: column;
     gap:5px;
+
+}
+.card:hover{
+    /* transform: scale(1.03); */
+    transform: translateY(-10px) scale(1.05);
 }
 .color-box{
     width: 38px;
@@ -81,4 +145,137 @@ span{
 .f{
     display:flex;
     justify-content: center;
+}
+
+body {
+    background-color: #0f0f0f;
+    color: white;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .btn {
+        position: static;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 10px;
+        width: 100%;
+        justify-content: center;
+        font-size: 12px;
+    }
+    
+    .btn ul {
+        font-size: 12px;
+    }
+    
+    .logo {
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .butn {
+        padding: 0.5rem 1rem;
+        font-size: 14px;
+    }
+    
+    .beaut {
+        font-size: 28px;
+    }
+    
+    .com {
+        font-size: 14px;
+    }
+    
+    .pre {
+        font-size: 14px;
+        text-align: center;
+    }
+    
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 0 20px;
+    }
+    
+    .card {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+    .container {
+        flex-direction: column;
+        gap: 10px;
+        padding: 1rem;
+    }
+    
+    .btn {
+        position: static;
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+        font-size: 11px;
+    }
+    
+    .btn ul {
+        font-size: 11px;
+    }
+    
+    .logo {
+        margin-bottom: 10px;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .butn {
+        width: 100%;
+        padding: 0.75rem;
+        font-size: 14px;
+    }
+    
+    .beaut {
+        font-size: 22px;
+    }
+    
+    .com {
+        font-size: 12px;
+    }
+    
+    .pre {
+        font-size: 12px;
+    }
+    
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 0 15px;
+    }
+    
+    .card {
+        width: 100%;
+    }
+}
+
+/* Desktop (1024px and above) */
+@media (min-width: 1024px) {
+    .btn {
+        position: absolute;
+        top: 35px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
 }
